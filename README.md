@@ -2,6 +2,8 @@
 
 Práticas de PostgreSQL e uma aplicação web de controle financeiro, feitas na disciplina de Laboratório de Banco de Dados da UNEMAT (2026/2).
 
+**[Abrir o Controle Financeiro](https://controle-financeiro-hugo.streamlit.app)**
+
 ![Dashboard do Controle Financeiro com dados fictícios](docs/dashboard.jpg)
 
 ## Controle Financeiro Pessoal
