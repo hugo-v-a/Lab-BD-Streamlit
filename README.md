@@ -24,15 +24,15 @@ Código em [`controle-financeiro/`](controle-financeiro).
 | 2 | DML | [`aula02_dml.sql`](sql/aula02_dml.sql) |
 | 3 | Usuários e permissões | [`aula03_dcl.sql`](sql/aula03_dcl.sql) |
 | 4 | Joins, agregações e subconsultas | [`aula04_consultas.sql`](sql/aula04_consultas.sql) |
-| 5 | Primeira conexão do Streamlit com o banco | [`app.py`](app.py), [`aula05_projeto.sql`](sql/aula05_projeto.sql) |
+| 5 | Primeira conexão do Streamlit com o banco | [`controle-financeiro/app.py`](controle-financeiro/app.py) |
 | 6 | Índices e `EXPLAIN` | [`aula06_indices.sql`](sql/aula06_indices.sql) |
 | 7 | Transações e rollback | [`aula07_transacoes.sql`](sql/aula07_transacoes.sql) |
-| 8 | Concorrência e isolamento | [`aula08_concorrencia.py`](python/aula08_concorrencia.py) |
-| 10 | Backup e restauração | [`aula10_backup_restore.sh`](aula10_backup_restore.sh) |
-| 11 | Row-Level Security e SQL Injection | [`aula11_seguranca.sql`](sql/aula11_seguranca.sql), [`aula11_sql_injection.py`](python/aula11_sql_injection.py) |
+| 8 | Concorrência e isolamento | [`aula08_concorrencia.py`](scripts/aula08_concorrencia.py) |
+| 10 | Backup e restauração | [`aula10_backup_restore.sh`](scripts/aula10_backup_restore.sh) |
+| 11 | Row-Level Security e SQL Injection | [`aula11_seguranca.sql`](sql/aula11_seguranca.sql), [`aula11_sql_injection.py`](scripts/aula11_sql_injection.py) |
 | 12 | Projeto final | [`controle-financeiro/`](controle-financeiro) |
 
-Os scripts conferem os próprios resultados e param se algo sair diferente do esperado.
+Exceto as consultas da Aula 4 e a tarefa do banco acadêmico, os scripts conferem os próprios resultados e param se algo sair diferente do esperado.
 
 ## Como rodar
 
@@ -49,13 +49,19 @@ streamlit run controle-financeiro/app.py
 
 ### Práticas
 
-Os scripts SQL usam o `psql`. A Aula 1 apaga e recria o banco `lab_database`; as Aulas 2 a 7 usam os dados dela, nessa ordem.
+Os scripts SQL usam o `psql`, e os de Python usam o `requirements.txt`. `aula01_ddl.sql` apaga e recria o banco `lab_database`, onde rodam os demais, em ordem. A tarefa da Aula 1 faz o mesmo com o banco `academico`.
 
 ```bash
 psql "postgresql://usuario@host/postgres" -f sql/aula01_ddl.sql
 
 export DATABASE_URL="postgresql://usuario@host/lab_database"
 psql "$DATABASE_URL" -f sql/aula02_dml.sql
-python python/aula08_concorrencia.py
-bash aula10_backup_restore.sh
+python scripts/aula08_concorrencia.py
+bash scripts/aula10_backup_restore.sh
+```
+
+Para testar o Controle Financeiro em um banco de teste:
+
+```bash
+python scripts/testar_app.py
 ```

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Aula 10: backup lógico, falha simulada, restauração e validação.
-# Uso: DATABASE_URL="postgresql://..." bash aula10_backup_restore.sh
+# Uso: DATABASE_URL="postgresql://..." bash scripts/aula10_backup_restore.sh
 # O pg_dump precisa ser da mesma versão do servidor, ou mais novo.
 set -euo pipefail
 : "${DATABASE_URL:?defina DATABASE_URL}"

@@ -1,4 +1,4 @@
--- Aula 3: DCL. Três perfis com permissões distintas no lab_database.
+-- Aula 3: DCL. Três perfis com permissões distintas no lab_database, depois da Aula 2.
 \encoding UTF8
 \set ON_ERROR_STOP on
 

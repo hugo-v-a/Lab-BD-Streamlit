@@ -1,4 +1,4 @@
--- Aula 11: integridade, privilégios e Row-Level Security.
+-- Aula 11: integridade, privilégios e Row-Level Security. Rodar no lab_database, depois da Aula 1.
 \encoding UTF8
 \set ON_ERROR_STOP on
 

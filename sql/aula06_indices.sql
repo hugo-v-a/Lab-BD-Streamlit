@@ -1,4 +1,4 @@
--- Aula 6: índices e otimização, medidos em 200 mil vendas fictícias.
+-- Aula 6: índices e otimização, medidos em 200 mil vendas fictícias. Rodar no lab_database, depois da Aula 1.
 \encoding UTF8
 \set ON_ERROR_STOP on
 

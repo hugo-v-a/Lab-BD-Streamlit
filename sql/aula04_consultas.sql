@@ -1,4 +1,4 @@
--- Aula 4: consultas avançadas sobre as vendas da Aula 2.
+-- Aula 4: consultas avançadas sobre as vendas da Aula 2. Rodar no lab_database, depois da Aula 2.
 \encoding UTF8
 \set ON_ERROR_STOP on
 

@@ -1,6 +1,6 @@
 """Aula 8: dois usuários alterando o mesmo registro ao mesmo tempo.
 
-Uso: DATABASE_URL="postgresql://..." python python/aula08_concorrencia.py
+Uso: DATABASE_URL="postgresql://..." python scripts/aula08_concorrencia.py
 """
 import os
 import threading

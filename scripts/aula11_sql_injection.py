@@ -1,6 +1,6 @@
 """Aula 11: SQL Injection e consultas parametrizadas.
 
-Uso: DATABASE_URL="postgresql://..." python python/aula11_sql_injection.py
+Uso: DATABASE_URL="postgresql://..." python scripts/aula11_sql_injection.py
 """
 import os
 

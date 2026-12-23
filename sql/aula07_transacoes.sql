@@ -1,4 +1,4 @@
--- Aula 7: transações. Uma venda grava pedido, item e baixa de estoque: ou tudo, ou nada.
+-- Aula 7: transações. Uma venda grava pedido, item e baixa de estoque: ou tudo, ou nada. Rodar no lab_database, depois da Aula 2.
 \encoding UTF8
 \set ON_ERROR_STOP on
 
