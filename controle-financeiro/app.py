@@ -149,12 +149,9 @@ def tela_dashboard(usuario_id):
                title="Entradas e saídas")
     )
     st.dataframe(
-        df,
+        df.style.format({"Valor": reais}),
         hide_index=True,
-        column_config={
-            "Data": st.column_config.DateColumn(format="DD/MM/YYYY"),
-            "Valor": st.column_config.NumberColumn(format="R$ %.2f"),
-        },
+        column_config={"Data": st.column_config.DateColumn(format="DD/MM/YYYY")},
     )
 
 
