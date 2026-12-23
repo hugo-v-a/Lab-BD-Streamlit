@@ -4,7 +4,7 @@ Práticas de PostgreSQL e uma aplicação web de controle financeiro, feitas na 
 
 **[Abrir o Controle Financeiro](https://controle-financeiro-hugo.streamlit.app)**
 
-![Dashboard do Controle Financeiro com dados fictícios](docs/dashboard.jpg)
+![Dashboard do Controle Financeiro com dados fictícios](docs/dashboard.png)
 
 ## Controle Financeiro Pessoal
 
